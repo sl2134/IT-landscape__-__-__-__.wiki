@@ -1,4 +1,5 @@
 # Docker
+![](https://bornsql.ca/wp-content/uploads/2023/01/docker.png)
 ## inleiding over docker
 Docker is een open-source platform dat containerisatie gebruikt om de ontwikkeling, verzending en uitvoering van applicaties te vereenvoudigen. In feite stelt Docker ontwikkelaars in staat om een applicatie met al zijn componenten te verpakken in een eenvoudige container.
 
