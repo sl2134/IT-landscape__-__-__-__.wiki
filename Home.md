@@ -1,4 +1,5 @@
 # Welkom, dit is mijn wiki van IT-Landscape
+## Hier vind u info en stappenplannen over docker, CMS, MongoDB en CI-CD. 
 
 # navigatie
 
