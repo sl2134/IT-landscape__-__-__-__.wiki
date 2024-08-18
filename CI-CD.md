@@ -75,4 +75,4 @@ docker run -dp 127.0.0.1:3000:3000 getting-started
 3. Test door wat items toe te voegen om te zien of ze van de front end naar de backend gaan. Als je de items ziet toegevoegd worden werkt het perefect.
 <img width="830" alt="Screenshot 2024-08-18 at 22 58 20" src="https://github.com/user-attachments/assets/e40e2343-3c7b-4828-a4fe-031579f2a3b2">
 
-## Image 
+## Image automatisch te pushen naar de Package Registry op Github.
