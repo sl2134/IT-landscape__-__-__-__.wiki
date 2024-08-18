@@ -127,39 +127,40 @@ docker-compose ps
 
 Als de status Up is is alles correct geladen.
 
+## Jouw CV pagina maken.
 
-4. Nu alles opgestart en klaarstaat kan u naar de WordPress gaan door de volgende link in je browser te zetten (http://localhost:8000). Eens u dit gedaan hebt zal u deze pagina voor u zien en mag u uw taal kiezen en op volgende klikken.
+1. Nu alles opgestart en klaarstaat kan u naar de WordPress gaan door de volgende link in je browser te zetten (http://localhost:8000). Eens u dit gedaan hebt zal u deze pagina voor u zien en mag u uw taal kiezen en op volgende klikken.
 <img width="1710" alt="Screenshot 2024-08-18 at 17 47 34" src="https://github.com/user-attachments/assets/c0007df6-d6f7-48cf-9a72-52f67f2b9407">
 
 
-5. Nu zal wordpress installatie volgen. Er wordt gevraagd om wat informatie in te geven zoals u de titel van uw website (hier vult u de titel in dat u wilt dat u website noemt), uw gebruikersnaam (kies een gebruikersnaam die u wilt gebruiken voor de login), uw paswoord (kies een sterk wachtwoord) en uw e-mail adres (zorg dat deze zeker correct is en kijk het dubbel na). vervolgens klik je op installeer WordPress als al gegevens correct zijn.
+2. Nu zal wordpress installatie volgen. Er wordt gevraagd om wat informatie in te geven zoals u de titel van uw website (hier vult u de titel in dat u wilt dat u website noemt), uw gebruikersnaam (kies een gebruikersnaam die u wilt gebruiken voor de login), uw paswoord (kies een sterk wachtwoord) en uw e-mail adres (zorg dat deze zeker correct is en kijk het dubbel na). vervolgens klik je op installeer WordPress als al gegevens correct zijn.
 <img width="1710" alt="Screenshot 2024-08-18 at 17 51 08" src="https://github.com/user-attachments/assets/c24c0256-f0aa-4a39-b281-690db61baf80">
 
 
-6. Nu zal u een scherm ziet dat uw WordPress geïnstalleerd is. klik nu op login.
+3. Nu zal u een scherm ziet dat uw WordPress geïnstalleerd is. klik nu op login.
 <img width="797" alt="Screenshot 2024-08-18 at 17 51 49" src="https://github.com/user-attachments/assets/19d3002d-a2cc-496b-81dd-8e59ee517520">
 
 
-7. Er zal nu gevraagd worden voor u in te loggen. Geef je gebruikersnaam of email in en je wachtwoord en klik op login.
+4. Er zal nu gevraagd worden voor u in te loggen. Geef je gebruikersnaam of email in en je wachtwoord en klik op login.
 <img width="797" alt="Screenshot 2024-08-18 at 17 52 04" src="https://github.com/user-attachments/assets/bc45a8ef-8333-4101-b490-6a2fb23df22c">
 
-8. Nu je bent ingelogd zie je het dashboard van Wordpress. Dit is het begin voor jou eerste website te maken.
+5. Nu je bent ingelogd zie je het dashboard van Wordpress. Dit is het begin voor jou eerste website te maken.
 <img width="1710" alt="Screenshot 2024-08-18 at 17 53 02" src="https://github.com/user-attachments/assets/f62e452c-634d-4506-b975-0503563f4844">
 
-9. Voor een nieuwe pagina te maken klikt u op pages links van het scherm. en vervolgens links vanboven op add new page klikken om de nieuwe pagina aan te maken.
+6. Voor een nieuwe pagina te maken klikt u op pages links van het scherm. en vervolgens links vanboven op add new page klikken om de nieuwe pagina aan te maken.
 <img width="1710" alt="Screenshot 2024-08-18 at 17 53 41" src="https://github.com/user-attachments/assets/6f5094bd-a1a5-4a91-8935-09abe8adc410">
 
-10. Nu zie je het begin van je hoofdpagina. 
+7. Nu zie je het begin van je hoofdpagina. 
 <img width="1710" alt="Screenshot 2024-08-18 at 17 54 43" src="https://github.com/user-attachments/assets/bddbe233-f575-48bd-8b9f-7747d16d7c9c">
 
-11. Voor onze cv te maken zullen we als titel Mijn CV gebruiken. Verder zal je dan je info invullen er onder en probeer wat de experimenteren met fotos en fonds.
+8. Voor onze cv te maken zullen we als titel Mijn CV gebruiken. Verder zal je dan je info invullen er onder en probeer wat de experimenteren met fotos en fonds.
 <img width="1710" alt="Screenshot 2024-08-18 at 18 12 21" src="https://github.com/user-attachments/assets/2b760cdf-6b62-4a4f-8a11-d324a73b1764">
 
-12. eens je website af is kan je rechts vanboven op publish klikken en je website bezichtigen door erna op je link te klikken rechts in het midden van je scherm 
+9. eens je website af is kan je rechts vanboven op publish klikken en je website bezichtigen door erna op je link te klikken rechts in het midden van je scherm 
 <img width="404" alt="Screenshot 2024-08-18 at 19 16 14" src="https://github.com/user-attachments/assets/564f2be3-d8fa-4b82-bfcd-fec9d6ddd6fa">
 <img width="1693" alt="Screenshot 2024-08-18 at 19 16 38" src="https://github.com/user-attachments/assets/26188271-9d4a-47dd-b347-9112b842bff7">
 
-13. nu je al deze stappen hebt gevolgd kan je een wordpress website maken met een docker compose. Veel succes met je volgende sites, ik wens je het beste!!
+10. nu je al deze stappen hebt gevolgd kan je een wordpress website maken met een docker compose. Veel succes met je volgende sites, ik wens je het beste!!
 
 
 
