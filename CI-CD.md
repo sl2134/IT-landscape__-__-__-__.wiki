@@ -76,3 +76,10 @@ docker run -dp 127.0.0.1:3000:3000 getting-started
 <img width="830" alt="Screenshot 2024-08-18 at 22 58 20" src="https://github.com/user-attachments/assets/e40e2343-3c7b-4828-a4fe-031579f2a3b2">
 
 ## Image automatisch te pushen naar de Package Registry op Github.
+
+1. we maken een .github directory aan en we maken een subdirectory genaamd workflows met de volgende commando.
+```
+mkdir -p .github/workflows
+```
+
+<img width="718" alt="Screenshot 2024-08-18 at 23 24 45" src="https://github.com/user-attachments/assets/5c7695ed-8420-41fc-bfd9-89d5f8fca0f5">
