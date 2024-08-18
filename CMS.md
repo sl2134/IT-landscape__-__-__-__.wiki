@@ -25,4 +25,56 @@ Veel websitebeheerders kiezen WordPress vanwege de gebruiksvriendelijke interfac
 Leuk weetje :WordPress wordt gebruikt door zo'n 40% van alle websites wereldwijd, van kleine websites tot grote nieuwssites. Een aantal grote websites die Wordpress gebruiken zijn: The New Yorker, BBC, Time Magazine en Vogue.
 
 ## Opstart-instructies 
+1. Maak een nieuwe directory aan voor het project. we noemen het wordpress-docker 
+Dit gaan we doen via de terminal.
+```
+mkdir wordpress-docker
+```
+eens de map aangemaakt is gaan we change directory (map veranderen) doen naar de wordpress-docker map.
+```
+cd wordpress-docker
+```
 
+<img width="565" alt="Screenshot 2024-08-18 at 17 37 37" src="https://github.com/user-attachments/assets/2086b7d9-6c33-4e80-aea6-7933376ad239">
+
+2. vervolgens maken we een docker-compose.yml file aan met deze inhoud erin.
+
+```ruby
+version: '3'
+
+services:
+  db:
+    image: mysql:8.0
+    volumes:
+      - db_data:/var/lib/mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: somewordpress
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: wordpress
+      MYSQL_PASSWORD: wordpress
+    platform: linux/arm64/v8
+
+  wordpress:
+    depends_on:
+      - db
+    image: wordpress:latest
+    ports:
+      - "8000:80"
+    restart: always
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+      WORDPRESS_DB_NAME: wordpress
+    volumes:
+      - wordpress_data:/var/www/html
+    platform: linux/arm64/v8
+
+volumes:
+  db_data:
+  wordpress_data:
+```
+Deze docker-compose.yml file zetten we in de wordpress-docker map die we juist aangemaakt hebben.
+
+3. 
